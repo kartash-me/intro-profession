@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Локальные данные практики 2 и файлы плагина GigaCode
+/practice2-local/
+/.gigacode/

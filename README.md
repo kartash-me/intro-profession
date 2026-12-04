@@ -10,12 +10,15 @@ JSON и отдельно выводит основные сведения о ф�
 
 ```bash
 python3 -m venv .venv
-.venv/bin/python -m pip install requests ipykernel
+.venv/bin/python -m pip install requests ipykernel python-dotenv
 ```
+
+В корне репозитория поместите свой активированный ключ OMDb в локальный файл `.env`
+в формате `OMDB_API_KEY=ваш_ключ`. Этот файл исключён из Git.
+[Получить ключ OMDb](https://www.omdbapi.com/apikey.aspx).
 
 Откройте проект в PyCharm Pro, выберите `.venv/bin/python` как интерпретатор проекта
 и запустите ячейки ноутбука сверху вниз с локальным ядром этого окружения.
-Введите название фильма и свой активированный ключ OMDb в скрытом поле ввода.
-[Получить ключ OMDb](https://www.omdbapi.com/apikey.aspx).
+Введите название фильма.
 
 Перед публикацией очистите выводы ячеек и сохраните ноутбук.

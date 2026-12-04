@@ -1,0 +1,193 @@
+{
+  "dataset_sha256": "3f2e3ce597c58593b8053f6f90f22fa82a1909c9a899ec148cf2225274f97daf",
+  "rows": [
+    {
+      "row_id": 1,
+      "count_adults": 2,
+      "count_children": 2,
+      "start_date": "08-05",
+      "nights": 7,
+      "price_per_day": null,
+      "remarks": [
+        "гостевой дом",
+        "парковка",
+        "недалеко от моря",
+        "Лазаревское"
+      ],
+      "note": "При диапазоне дат приезда выбрана ранняя дата. Указана длительность 7 дней."
+    },
+    {
+      "row_id": 2,
+      "count_adults": 2,
+      "count_children": 1,
+      "start_date": "07-12",
+      "nights": 5,
+      "price_per_day": null,
+      "remarks": [
+        "все удобства",
+        "недалеко от моря",
+        "заезд в 01:00"
+      ],
+      "note": "Пять ночей между 12 и 17 июля."
+    },
+    {
+      "row_id": 3,
+      "count_adults": null,
+      "count_children": null,
+      "start_date": "08-01",
+      "nights": 11,
+      "price_per_day": null,
+      "remarks": [
+        "бассейн",
+        "Лазаревское"
+      ],
+      "note": "Четыре гостя без разбивки по возрасту."
+    },
+    {
+      "row_id": 4,
+      "count_adults": null,
+      "count_children": null,
+      "start_date": "09-03",
+      "nights": 7,
+      "price_per_day": null,
+      "remarks": [],
+      "note": "Названы два гостя без разбивки по возрасту и длительность 7 дней."
+    },
+    {
+      "row_id": 5,
+      "count_adults": 4,
+      "count_children": 2,
+      "start_date": "09-05",
+      "nights": 12,
+      "price_per_day": null,
+      "remarks": [
+        "Лазаревское"
+      ],
+      "note": "Разность дат выезда и заезда равна 12."
+    },
+    {
+      "row_id": 6,
+      "count_adults": null,
+      "count_children": null,
+      "start_date": "07-18",
+      "nights": 10,
+      "price_per_day": null,
+      "remarks": [
+        "Лазаревское",
+        "недорогой стандарт или эконом",
+        "два двухместных номера"
+      ],
+      "note": "Два номера по два человека дают четыре места. Состав по возрасту неизвестен."
+    },
+    {
+      "row_id": 7,
+      "count_adults": 2,
+      "count_children": 1,
+      "start_date": "08-17",
+      "nights": 8,
+      "price_per_day": null,
+      "remarks": [],
+      "note": "Указаны двое взрослых и девочка. Возраст девочки не является числом гостей."
+    },
+    {
+      "row_id": 8,
+      "count_adults": 2,
+      "count_children": 0,
+      "start_date": "07-03",
+      "nights": 6,
+      "price_per_day": 1300,
+      "remarks": [
+        "Лоо"
+      ],
+      "note": "Семейная пара означает двоих взрослых без детей. Взяты верхняя граница длительности и предел суточной цены."
+    },
+    {
+      "row_id": 9,
+      "count_adults": 2,
+      "count_children": 2,
+      "start_date": "08-10",
+      "nights": 10,
+      "price_per_day": null,
+      "remarks": [
+        "недалеко от моря"
+      ],
+      "note": "Десять ночей между 10 и 20 августа."
+    },
+    {
+      "row_id": 10,
+      "count_adults": 1,
+      "count_children": 1,
+      "start_date": null,
+      "nights": null,
+      "price_per_day": null,
+      "remarks": [
+        "все удобства",
+        "до моря не более 10 минут",
+        "оборудованные пляжи",
+        "развлечения рядом",
+        "заезд примерно в середине июня"
+      ],
+      "note": "Середина июня не задаёт точный день. Минуты пути до моря не являются длительностью проживания."
+    },
+    {
+      "row_id": 11,
+      "count_adults": 2,
+      "count_children": 3,
+      "start_date": "09-20",
+      "nights": 10,
+      "price_per_day": null,
+      "remarks": [
+        "на берегу моря"
+      ],
+      "note": "Число 5 относится ко всей семье. Просьба сообщить цену не задаёт предел бюджета."
+    },
+    {
+      "row_id": 12,
+      "count_adults": 2,
+      "count_children": 1,
+      "start_date": "04-25",
+      "nights": 10,
+      "price_per_day": null,
+      "remarks": [
+        "душ и туалет в номере"
+      ],
+      "note": "Между 25 апреля и 5 мая десять ночей."
+    },
+    {
+      "row_id": 13,
+      "count_adults": null,
+      "count_children": null,
+      "start_date": "07-25",
+      "nights": 11,
+      "price_per_day": null,
+      "remarks": [],
+      "note": "При заезде 25 июля выезд 4 или 5 августа даёт 10 или 11 ночей. Взяли максимум по правилу диапазона, хотя в заявке также сказано о 10 днях."
+    },
+    {
+      "row_id": 14,
+      "count_adults": null,
+      "count_children": null,
+      "start_date": null,
+      "nights": null,
+      "price_per_day": null,
+      "remarks": [
+        "частный сектор",
+        "эконом"
+      ],
+      "note": "Указаны двое гостей без разбивки по возрасту. Конкретной цены и дат нет."
+    },
+    {
+      "row_id": 15,
+      "count_adults": null,
+      "count_children": null,
+      "start_date": "05-26",
+      "nights": 19,
+      "price_per_day": null,
+      "remarks": [
+        "рядом с санаторием «Бирюза»",
+        "две маленькие собаки"
+      ],
+      "note": "Один человек без указания возраста. Собаки учитываются в пожеланиях, а не в количестве гостей."
+    }
+  ]
+}

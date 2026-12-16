@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>История покупок | Instacart Demo</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell site-header__inner">
+      <a class="brand" href="{{ url_for('index') }}">Instacart Demo</a>
+      {% if user_id is not none %}
+        <span class="current-client">Клиент № {{ user_id }}</span>
+      {% endif %}
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">История покупок</h1>
+      <p>Посмотрите, какие продукты клиент покупает чаще всего, и получите рекомендацию GigaChat.</p>
+    </section>
+
+    {% if error %}
+      <p class="message message--error" role="alert">{{ error }}</p>
+    {% endif %}
+    {% if notice %}
+      <p class="message message--notice" role="status">{{ notice }}</p>
+    {% endif %}
+
+    <div class="controls">
+      <section class="card control" aria-labelledby="client-title">
+        <h2 id="client-title">Клиент</h2>
+        {% if user_id is none %}
+          <form method="post" action="{{ url_for('login') }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <label for="user-id">ID клиента</label>
+            <div class="form-row">
+              <input id="user-id" name="user_id" type="number" inputmode="numeric"
+                     min="1" max="2147483647" step="1" required>
+              <button type="submit">Авторизоваться</button>
+            </div>
+          </form>
+        {% else %}
+          <div class="form-row selected-client">
+            <p>ID клиента <strong>{{ user_id }}</strong></p>
+            <form method="post" action="{{ url_for('logout') }}">
+              <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+              <button class="button-secondary" type="submit">Выйти</button>
+            </form>
+          </div>
+        {% endif %}
+      </section>
+
+      <section class="card control" aria-labelledby="analysis-title">
+        <h2 id="analysis-title">Анализ покупок</h2>
+        <form method="post" action="{{ url_for('history') }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <div class="analysis-actions">
+            <button type="submit"{% if user_id is none %} disabled{% endif %}>Запустить анализ</button>
+            {% if user_id is none %}
+              <p class="hint">Сначала выберите клиента.</p>
+            {% endif %}
+          </div>
+        </form>
+      </section>
+    </div>
+
+    {% if products %}
+      <section class="card result" aria-labelledby="products-title">
+        <h2 id="products-title">Топ-10 товаров клиента</h2>
+        <div class="table-wrap" role="region" aria-labelledby="products-title" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">№</th>
+                <th scope="col">Товар</th>
+                <th scope="col">Категория</th>
+                <th scope="col">Отдел</th>
+                <th class="count" scope="col">Заказов</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for product in products %}
+                <tr>
+                  <td>{{ loop.index }}</td>
+                  <th scope="row">{{ product.product_name }}</th>
+                  <td>{{ product.aisle }}</td>
+                  <td>{{ product.department_rus }}</td>
+                  <td class="count">{{ product.order_count }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    {% endif %}
+
+    {% if recommendation %}
+      <section class="card result result--recommendation" aria-labelledby="recommendation-title">
+        <h2 id="recommendation-title">Рекомендация GigaChat</h2>
+        <p class="recommendation-text">{{ recommendation }}</p>
+      </section>
+    {% endif %}
+
+    {% if prompt_text %}
+      <details class="card result">
+        <summary>Текст запроса к GigaChat</summary>
+        <pre>{{ prompt_text }}</pre>
+      </details>
+    {% endif %}
+  </main>
+</body>
+</html>

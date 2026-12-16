@@ -51,3 +51,11 @@ python3 -m venv .venv
    число совпадений, число ошибок, точность и номера ошибочных строк. Таблица с
    исходными ответами, эталонами и результатами сравнения сохраняется локально
    в `practice2-local/rental_with_results.csv` (UTF-8 с BOM).
+
+## Практика 4. MVP на Flask
+
+[Публичное приложение на Amvera](https://instacart-flask-kartash.msk1.amvera.tech/)
+
+[Приложение и инструкция запуска](flask-app/README.md) · [Ноутбук](demo_rest_api.ipynb) · [Рефлексия](reflection4.md)
+
+Flask проверяет учебный идентификатор клиента, получает историю покупок и передаёт частоты товаров в GigaChat для рекомендации. Сквозная проверка опубликованной версии 7c4cea71: вход и анализ HTTP 200, 10 товаров и реальная рекомендация GigaChat, проверка TLS включена. Опубликованные службы Loginom принимают JSON по HTTPS. [CheckUserId](https://edu.loginom.dev/lgi/rest/instacart_ws_Kartashov/CheckUserId) · [GetUserHistory](https://edu.loginom.dev/lgi/rest/instacart_ws_Kartashov/GetUserHistory) · [Схема REST](https://edu.loginom.dev/lgi/rest/instacart_ws_Kartashov/help)
